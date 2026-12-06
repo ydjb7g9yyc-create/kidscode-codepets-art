@@ -114,3 +114,9 @@ git push
 5. If ChatGPT can describe image details not written in the README, pixel reading works. If it only repeats text, fall back to ZIP/manual upload or Google Drive.
 
 Do not share a personal access token in chat. The GitHub connector should use its own OAuth flow.
+
+## 3D Asset Lab
+
+Interactive Three.js lab with CC0 assets:
+
+https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/
