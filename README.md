@@ -1,15 +1,15 @@
 # KidsCode CodePets Art Assets
 
-Private art-asset repository for KidsCode CodePets. This repository is intentionally separate from the product codebase so large images, review boards, and art manifests do not pollute the application repository.
+Public art-asset repository for KidsCode CodePets. This repository is intentionally separate from the product codebase so large images, review boards, and art manifests do not pollute the application repository.
 
-- Status: **private, art-only**
+- Status: **public, art-only**
 - Current character: CP001 小码 Codey
 - Current direction: 3C
 - 3C-A visual status: `VISUALLY_ACCEPTED_AS_BASELINE`
 - 3C-A engineering status: **not accepted** (alpha/safe-margin/three-view/A-pose pending)
 - 3C-B image: **not yet produced** (expected from ChatGPT; Agent imports and checks)
 - No API keys, tokens, accounts, or production data are stored here.
-- Remote: https://github.com/ydjb7g9yyc-create/kidscode-codepets-art (private)
+- Remote: https://github.com/ydjb7g9yyc-create/kidscode-codepets-art (public)
 
 ---
 
@@ -78,7 +78,7 @@ SECURITY.md
 
 ## Rules
 
-- This repository is **private**. Do not make it public without the owner's decision.
+- This repository is **public**. Do not commit secrets, credentials, personal data, or production data; everything here is publicly visible.
 - No API keys, tokens, `.env` files, personal data, or production database exports.
 - Preserve original images; put derivatives in `qa/` or `review/`, never overwrite originals.
 - Record source, tool, model, prompt, seed, hash, and unknown fields honestly.
@@ -89,18 +89,17 @@ SECURITY.md
 
 ## Remote repository
 
-The repository is live and private:
+The repository is live and public:
 
 - URL: https://github.com/ydjb7g9yyc-create/kidscode-codepets-art
-- Visibility: PRIVATE
+- Visibility: PUBLIC
 - Default branch: `main`
-- Local repo: `/Users/yijia/kidscode-codepets-art`
 - Remote: `origin`
 
 To push future art updates:
 
 ```bash
-cd /Users/yijia/kidscode-codepets-art
+cd kidscode-codepets-art
 git add .
 git commit -m "art: add <asset>"
 git push

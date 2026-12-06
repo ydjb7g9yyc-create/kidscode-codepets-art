@@ -1,11 +1,10 @@
 # Security & Access
 
-- Repository visibility: **private**.
+- Repository visibility: **public**.
 - Contents: art assets, manifests, design/review documents only.
 - No API keys, tokens, `.env` files, passwords, production database exports, or personal data.
 - Original images are preserved; QA derivatives are separate.
-- Do not make the repository public without the owner's decision.
-- External collaborators/ChatGPT should have read-only access unless the owner explicitly grants more.
+- External collaborators/ChatGPT have read-only access by default; the public can view/download the assets.
 - If a credential is accidentally committed, rotate it immediately and remove it from history; do not rely on deleting the file alone.
 
 ## Recommended access

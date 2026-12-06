@@ -150,8 +150,7 @@
   ],
   "repository": {
     "name": "kidscode-codepets-art",
-    "visibility": "private",
-    "localPath": "/Users/yijia/kidscode-codepets-art",
+    "visibility": "public",
     "note": "Art-only repository; no secrets."
   }
 }
