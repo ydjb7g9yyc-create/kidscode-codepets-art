@@ -1,0 +1,630 @@
+{
+  "generatedAt": "2026-12-06",
+  "labVersion": "0.1",
+  "models": [
+    {
+      "id": "robot-expressive",
+      "name": "RobotExpressive",
+      "category": "character",
+      "path": "assets/robot-expressive/RobotExpressive.glb",
+      "available": true,
+      "fileSize": 463988,
+      "sha256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+      "source": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive",
+      "author": "Tomás Laulhé; modifications by Don McCurdy",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "14 animations; Head morph targets Angry/Surprised/Sad; 43 bones. No Happy morph target.",
+      "tags": [
+        "robot",
+        "main-prototype",
+        "rigged",
+        "morph"
+      ]
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin",
+      "category": "character",
+      "path": "assets/quaternius/monsters/Penguin.gltf",
+      "available": true,
+      "fileSize": 429699,
+      "sha256": "eba50d9ccc63465ebf5e4c7223995688812a3f0690466bc39994aa564584dbad",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Cute%20Animated%20Monsters%20-%20Aug%202020/glTF/Penguin.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "CC0 per FreeModels root README; pack has no separate LICENSE file.",
+      "tags": [
+        "monster",
+        "animated"
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "category": "character",
+      "path": "assets/quaternius/monsters/Panda.gltf",
+      "available": true,
+      "fileSize": 520192,
+      "sha256": "774087a972bcabbefb0753df2543fca1d072e3527be0d8b298b4dfcb374593c3",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Cute%20Animated%20Monsters%20-%20Aug%202020/glTF/Panda.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "CC0 per FreeModels root README; pack has no separate LICENSE file.",
+      "tags": [
+        "monster",
+        "animated"
+      ]
+    },
+    {
+      "id": "yellow-dragon",
+      "name": "YellowDragon",
+      "category": "character",
+      "path": "assets/quaternius/monsters/YellowDragon.gltf",
+      "available": true,
+      "fileSize": 634125,
+      "sha256": "36533a6e63b09126708888a5ec606f1554190b51bf177b11be120f47de453e29",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Cute%20Animated%20Monsters%20-%20Aug%202020/glTF/YellowDragon.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "CC0 per FreeModels root README; pack has no separate LICENSE file.",
+      "tags": [
+        "monster",
+        "animated"
+      ]
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "category": "character",
+      "path": "assets/quaternius/monsters/Mushroom.gltf",
+      "available": true,
+      "fileSize": 413763,
+      "sha256": "9a47d42b2f8f7ae9caf0d1bf3bdf6dc037457f2f6e75d14ef0c209bb7e14a76e",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Cute%20Animated%20Monsters%20-%20Aug%202020/glTF/Mushroom.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "CC0 per FreeModels root README; pack has no separate LICENSE file.",
+      "tags": [
+        "monster",
+        "animated"
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "category": "character",
+      "path": "assets/quaternius/monsters/Ghost.gltf",
+      "available": true,
+      "fileSize": 457860,
+      "sha256": "1ad3bb4f71a1050d74a6583e4f6a59d70e7189ed198c59aacf710e47d78dadd2",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Cute%20Animated%20Monsters%20-%20Aug%202020/glTF/Ghost.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "CC0 per FreeModels root README; pack has no separate LICENSE file.",
+      "tags": [
+        "monster",
+        "animated"
+      ]
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "category": "character",
+      "path": "assets/quaternius/animals/Fox.gltf",
+      "available": true,
+      "fileSize": 3163174,
+      "sha256": "2f36e3c9c75ecddda85c5f9944e98ee1e88e7c679a546534aff1cea8ecde64c7",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Ultimate%20Animated%20Animals%20-%20July%202021/glTF/Fox.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Pack has License.txt (CC0).",
+      "tags": [
+        "animal",
+        "animated"
+      ]
+    },
+    {
+      "id": "planet-1",
+      "name": "Planet 1",
+      "category": "space",
+      "path": "assets/quaternius/space/Planet_1.gltf",
+      "available": true,
+      "fileSize": 146885,
+      "sha256": "1a3070592f759b0e40535d3bd7ccfd5b7eeb6ded15a4c044cff679492ad3688a",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Ultimate%20Space%20Kit%20-%20March%202023/Environment/GLTF/Planet_1.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Pack has License.txt (CC0).",
+      "tags": [
+        "space",
+        "scene"
+      ]
+    },
+    {
+      "id": "house-single",
+      "name": "House Single",
+      "category": "space",
+      "path": "assets/quaternius/space/House_Single.gltf",
+      "available": true,
+      "fileSize": 49054,
+      "sha256": "3add23307666ab91cc401ea21d06f85202021d37db0434165f18378bd267e5b1",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Ultimate%20Space%20Kit%20-%20March%202023/Environment/GLTF/House_Single.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Pack has License.txt (CC0).",
+      "tags": [
+        "space",
+        "scene"
+      ]
+    },
+    {
+      "id": "base-large",
+      "name": "Base Large",
+      "category": "space",
+      "path": "assets/quaternius/space/Base_Large.gltf",
+      "available": true,
+      "fileSize": 164167,
+      "sha256": "08fd1b72cd1a8656e48129323bc0b6286ed6eb5870674d1bab3cd72b4d883605",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Ultimate%20Space%20Kit%20-%20March%202023/Environment/GLTF/Base_Large.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Pack has License.txt (CC0).",
+      "tags": [
+        "space",
+        "scene"
+      ]
+    },
+    {
+      "id": "rover-1",
+      "name": "Rover 1",
+      "category": "space",
+      "path": "assets/quaternius/space/Rover_1.gltf",
+      "available": true,
+      "fileSize": 441623,
+      "sha256": "45851ac7cb29e01f68b6d70b1bb14767ba6ea0920c2eae6b4a19fcea57d1f805",
+      "source": "https://github.com/agentkaerf/FreeModels/blob/main/Ultimate%20Space%20Kit%20-%20March%202023/Vehicles/GLTF/Rover_1.gltf",
+      "author": "Quaternius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Pack has License.txt (CC0).",
+      "tags": [
+        "space",
+        "scene"
+      ]
+    },
+    {
+      "id": "bed-double-a",
+      "name": "Bed Double A",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/bed_double_A.gltf",
+      "available": true,
+      "fileSize": 3011,
+      "sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/bed_double_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "chair-a",
+      "name": "Chair A",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/chair_A.gltf",
+      "available": true,
+      "fileSize": 3022,
+      "sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "table-medium",
+      "name": "Table Medium",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/table_medium.gltf",
+      "available": true,
+      "fileSize": 2973,
+      "sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "lamp-standing",
+      "name": "Lamp Standing",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/lamp_standing.gltf",
+      "available": true,
+      "fileSize": 3034,
+      "sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "shelf-a-big",
+      "name": "Shelf A Big",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/shelf_A_big.gltf",
+      "available": true,
+      "fileSize": 3025,
+      "sha256": "e2f1e24576e603a390f29f5c55c2013389cebaddb0255e1a4808e35ef1279873",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/shelf_A_big.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "couch-pillows",
+      "name": "Couch Pillows",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/couch_pillows.gltf",
+      "available": true,
+      "fileSize": 3030,
+      "sha256": "d3396c15fc460c5db1e2db95b06bb623140c269369f2e9bc38dc4d3b5807011c",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/couch_pillows.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "rug-rectangle-a",
+      "name": "Rug Rectangle A",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/rug_rectangle_A.gltf",
+      "available": true,
+      "fileSize": 2971,
+      "sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "cactus-medium-a",
+      "name": "Cactus Medium A",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/cactus_medium_A.gltf",
+      "available": true,
+      "fileSize": 3072,
+      "sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "cabinet-medium-decorated",
+      "name": "Cabinet Medium Decorated",
+      "category": "furniture",
+      "path": "assets/kaykit/furniture/cabinet_medium_decorated.gltf",
+      "available": true,
+      "fileSize": 3060,
+      "sha256": "144b417f282e689ad4c40e8357c5ab76ad26fe3ca0fd777cca29d59eb6013a81",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/main/addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium_decorated.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "basemodule-a",
+      "name": "Base Module A",
+      "category": "space-base",
+      "path": "assets/kaykit/space/basemodule_A.gltf",
+      "available": true,
+      "fileSize": 3064,
+      "sha256": "d35b464e862ea0cea36733b0e60b0ca645677615bd8393f598ef27fe19c3938e",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/basemodule_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "cargo-a-stacked",
+      "name": "Cargo A Stacked",
+      "category": "space-base",
+      "path": "assets/kaykit/space/cargo_A_stacked.gltf",
+      "available": true,
+      "fileSize": 3075,
+      "sha256": "bea2bee3b1f4a9da3735ae0da6ffc1ce481468def3b8d8eb9664f5f308656e1a",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/cargo_A_stacked.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "cargodepot-a",
+      "name": "Cargo Depot A",
+      "category": "space-base",
+      "path": "assets/kaykit/space/cargodepot_A.gltf",
+      "available": true,
+      "fileSize": 3079,
+      "sha256": "ebed5b7362bfc98e36396edcca6c653a1a51dd8f31ecf7e305f70ab12e7de128",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/cargodepot_A.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "drill-structure",
+      "name": "Drill Structure",
+      "category": "space-base",
+      "path": "assets/kaykit/space/drill_structure.gltf",
+      "available": true,
+      "fileSize": 5127,
+      "sha256": "23ab7f68d8bf61dc5b56ab080860f9551fd40edca95442bfb9d3319d183803e6",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/drill_structure.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "lights",
+      "name": "Lights",
+      "category": "space-base",
+      "path": "assets/kaykit/space/lights.gltf",
+      "available": true,
+      "fileSize": 3064,
+      "sha256": "029a1d553214b256a8c57e3c04f4799ed8610e37fa8645fbfc3d4ce423fed915",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/lights.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "solarpanel",
+      "name": "Solar Panel",
+      "category": "space-base",
+      "path": "assets/kaykit/space/solarpanel.gltf",
+      "available": true,
+      "fileSize": 3066,
+      "sha256": "55ff7bb1e8171b9882547bce0f29a4dd711ed3f097e33c05dab9dd3eceb36c9a",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/solarpanel.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "spacetruck",
+      "name": "Space Truck",
+      "category": "space-base",
+      "path": "assets/kaykit/space/spacetruck.gltf",
+      "available": true,
+      "fileSize": 10917,
+      "sha256": "4bf9dcd2eb32b547ece2d9323ab86eea6d7b2f44abf30dc936d613b42e2e874b",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/spacetruck.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "terrain-low",
+      "name": "Terrain Low",
+      "category": "space-base",
+      "path": "assets/kaykit/space/terrain_low.gltf",
+      "available": true,
+      "fileSize": 2947,
+      "sha256": "1b9846a156f729da1e66cc186d38393125532f521dc76c6bbadf6fe31f77e598",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/addons/kaykit_space_base_bits/Assets/gltf/terrain_low.gltf",
+      "author": "Kay Lousberg (KayKit)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "space",
+        "modular"
+      ]
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/house.gltf",
+      "available": true,
+      "fileSize": 9710,
+      "sha256": "2df14f87a9d405f135ddfd050d05d2691b862706008643396c7ed8a820223155",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/house.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "tree-large",
+      "name": "Tree Large",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/tree_large.gltf",
+      "available": true,
+      "fileSize": 3554,
+      "sha256": "d87801cf38f34128d5867455948db7cca0c3d27517ece0cd64dc00dd22b05def",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/tree_large.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "fence-straight-long",
+      "name": "Fence Long",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/fence_straight_long.gltf",
+      "available": true,
+      "fileSize": 3584,
+      "sha256": "15fed32bfa2c89655a2ecf9e231e02b599036c069042af1436c05ec41ca59edb",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/fence_straight_long.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "bench-a",
+      "name": "Bench A",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/bench_A.gltf",
+      "available": true,
+      "fileSize": 3497,
+      "sha256": "3cc432af7d5a058a6304d39947d01066247b24f45b685457a2f916d09558b99e",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/bench_A.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "floor-base",
+      "name": "Floor Base",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/floor_base.gltf",
+      "available": true,
+      "fileSize": 3467,
+      "sha256": "79debfa0ea5e7535165caef46ab63e2944d42c0bcef8341d16a84885d2c5a7b6",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/floor_base.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "mailbox",
+      "name": "Mailbox",
+      "category": "cozy",
+      "path": "assets/tinytreats/house/mailbox.gltf",
+      "available": true,
+      "fileSize": 7667,
+      "sha256": "b4c2a8bc3f5c0c04fb680f512c61fc0beee27e78c18d65f6e39d013922bdcfc1",
+      "source": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0/blob/main/addons/tiny_treats_homely_house_set/Assets/gltf/mailbox.gltf",
+      "author": "Isa Lousberg (Tiny Treats)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Includes .bin + shared atlas texture.",
+      "tags": [
+        "cozy",
+        "house"
+      ]
+    },
+    {
+      "id": "kenney-catalog",
+      "name": "Kenney CC0 catalog",
+      "category": "catalog",
+      "path": null,
+      "available": false,
+      "fileSize": null,
+      "sha256": null,
+      "source": "https://github.com/shorepine/kenney",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Catalog only; not downloaded in this first lab pass. UI/Cube Pets/Space Kit optional later.",
+      "tags": [
+        "catalog",
+        "ui",
+        "2d"
+      ]
+    }
+  ]
+}

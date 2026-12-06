@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodePets Asset Lab · 开源美术资源验证</title>
+    <link rel="icon" href="data:," />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="./static/index-BA64xLlW.js"></script>
+    <link rel="stylesheet" crossorigin href="./static/index-DnceLczP.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">CODEPETS · ASSET LAB</p>
+          <h1>开源 3D 美术资源验证</h1>
+        </div>
+        <div class="status">
+          <span id="status-pill" class="pill">加载中</span>
+          <span id="perf-pill" class="pill pill--muted">— FPS</span>
+        </div>
+      </header>
+
+      <aside class="sidebar">
+        <input id="search" class="search" type="search" placeholder="搜索模型、资源、动画…" />
+        <div id="categories" class="categories"></div>
+        <div id="model-list" class="model-list"></div>
+        <p class="side-note">只加载可核查授权的 CC0 资源；Kenney 仅目录占位。</p>
+      </aside>
+
+      <main class="viewport-wrap">
+        <div id="viewport" class="viewport"></div>
+        <div class="viewport-hud">
+          <div>
+            <p class="eyebrow" id="hud-category">—</p>
+            <h2 id="hud-name">选择一个资源</h2>
+          </div>
+          <div class="hud-actions">
+            <button id="btn-reset" class="icon-btn" title="重置相机">⌖</button>
+            <button id="btn-equipment" class="icon-btn" title="装备跟随测试">◇</button>
+            <button id="btn-retrofit" class="icon-btn" title="CP001 改造演示">CP</button>
+            <button id="btn-click" class="icon-btn" title="点击角色互动">☝</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <label>动画
+            <select id="anim-select"></select>
+          </label>
+          <label>表情
+            <select id="expr-select"></select>
+          </label>
+          <button id="btn-play" class="btn">暂停</button>
+          <button id="btn-loop" class="btn">循环：开</button>
+          <label class="speed">速度 <input id="speed" type="range" min="0.25" max="2" step="0.05" value="1" /></label>
+          <button id="btn-compare" class="btn">并排对比 3 只</button>
+          <button id="btn-retrofit-toolbar" class="btn">CP001 改造演示</button>
+          <button id="btn-capture" class="btn">捕获 12 帧</button>
+        </div>
+        <div id="toast" class="toast" hidden></div>
+      </main>
+
+      <aside class="info">
+        <section class="info-card">
+          <h3>模型信息</h3>
+          <dl id="meta"></dl>
+        </section>
+        <section class="info-card">
+          <h3>动画 / 表情</h3>
+          <div id="anim-list" class="chips"></div>
+          <div id="expr-list" class="chips"></div>
+        </section>
+        <section class="info-card">
+          <h3>授权与来源</h3>
+          <div id="license"></div>
+        </section>
+        <section class="info-card">
+          <h3>验证提示</h3>
+          <ul class="notes">
+            <li>动画名称由 GLTFLoader 实时读取，不是静态截图。</li>
+            <li>RobotExpressive 只有 Angry / Surprised / Sad 三个面部 morph；没有 Happy morph，开心用身体动作表达。</li>
+            <li>透明序列帧捕获使用当前 Three.js 渲染器，512×512、透明背景。</li>
+            <li>无动画/无骨骼的资源会如实标注。</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+  </body>
+</html>
