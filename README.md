@@ -9,6 +9,7 @@ Private art-asset repository for KidsCode CodePets. This repository is intention
 - 3C-A engineering status: **not accepted** (alpha/safe-margin/three-view/A-pose pending)
 - 3C-B image: **not yet produced** (expected from ChatGPT; Agent imports and checks)
 - No API keys, tokens, accounts, or production data are stored here.
+- Remote: https://github.com/ydjb7g9yyc-create/kidscode-codepets-art (private)
 
 ---
 
@@ -86,35 +87,31 @@ SECURITY.md
 
 ---
 
-## Push to a private GitHub repository
+## Remote repository
 
-This local folder is ready to become `kidscode-codepets-art` (or another private repo name).
+The repository is live and private:
 
-The machine currently has no GitHub CLI, no GitHub SSH key, and no GitHub remote. Choose one:
+- URL: https://github.com/ydjb7g9yyc-create/kidscode-codepets-art
+- Visibility: PRIVATE
+- Default branch: `main`
+- Local repo: `/Users/yijia/kidscode-codepets-art`
+- Remote: `origin`
 
-### Option A: GitHub web + HTTPS
-
-1. Create a **private** repository on GitHub, e.g. `kidscode-codepets-art`.
-2. In this folder:
-
-```bash
-git remote add origin https://github.com/<your-account>/kidscode-codepets-art.git
-git branch -M main
-git push -u origin main
-```
-
-GitHub will prompt for credentials/token. Do not paste a token into chat.
-
-### Option B: Install GitHub CLI and log in
-
-Install `gh` using your preferred method, run `gh auth login`, then:
+To push future art updates:
 
 ```bash
-gh repo create kidscode-codepets-art --private --source=. --remote=origin --push
+cd /Users/yijia/kidscode-codepets-art
+git add .
+git commit -m "art: add <asset>"
+git push
 ```
 
----
+## Connect ChatGPT
 
-## Read test
+1. In ChatGPT, open the GitHub connector / app authorization.
+2. Authorize access to the `ydjb7g9yyc-create` account.
+3. Select only `kidscode-codepets-art` (read-only is enough).
+4. Open `tests/read-test/CP001-read-test-256.png` and run the questions in [READ-TEST.md](READ-TEST.md).
+5. If ChatGPT can describe image details not written in the README, pixel reading works. If it only repeats text, fall back to ZIP/manual upload or Google Drive.
 
-See [READ-TEST.md](READ-TEST.md). The test verifies whether ChatGPT's GitHub connector can actually read pixels, not just filenames and text.
+Do not share a personal access token in chat. The GitHub connector should use its own OAuth flow.
