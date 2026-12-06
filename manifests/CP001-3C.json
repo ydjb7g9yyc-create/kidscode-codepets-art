@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "3.0.0-external",
+  "product": "KidsCode CodePets",
+  "date": "2026-12-06",
+  "sourceMode": "ChatGPT external concept generation; user-provided files",
+  "alibabaStatus": {
+    "status": "BLOCKED_QUOTA",
+    "generated": "0/3",
+    "message": "Token Plan monthly quota exhausted; retained as separate record"
+  },
+  "assets": [
+    {
+      "assetId": "CP001-S03-3C-CANDIDATE",
+      "assetType": "character-concept-candidate",
+      "speciesId": "CP-001",
+      "stageId": "S03",
+      "direction": "3C",
+      "fileName": "CP001-S03-3C-CANDIDATE.png",
+      "path": "assets/CP001/3C/original/CP001-S03-3C-CANDIDATE.png",
+      "status": "SELECTED_FOR_REFINEMENT",
+      "approved": false,
+      "production": false,
+      "source": {
+        "provider": "ChatGPT (external conversation)",
+        "model": "UNKNOWN",
+        "prompt": "UNKNOWN",
+        "seed": "UNKNOWN",
+        "generatedAt": "UNKNOWN",
+        "receivedAt": "2026-12-06",
+        "processing": "Cropped from third-group concept sheet; not regenerated",
+        "groupSource": "assets/CP001/3C/original/CP001-3C-GROUP-SOURCE.png"
+      },
+      "technical": {
+        "width": 724,
+        "height": 724,
+        "mode": "RGBA",
+        "alpha": {
+          "transparent": 222918,
+          "opaque": 96,
+          "soft": 301162,
+          "a1_10": 91820,
+          "a11_64": 14753,
+          "a65_128": 1788,
+          "a129_200": 1959,
+          "a201_254": 190842,
+          "softPct": 57.45
+        },
+        "bboxAlphaGt10": [
+          96,
+          0,
+          607,
+          713
+        ],
+        "bboxAlphaGt128": [
+          97,
+          4,
+          605,
+          712
+        ],
+        "bboxAlphaGt250": [
+          98,
+          15,
+          604,
+          711
+        ],
+        "fileSize": 495581,
+        "sha256": "2a96398e4fea673a043ecbd27948ebed3f89f5f98148a01315bd410c5e8603b3"
+      },
+      "safeMargin": {
+        "left": 96,
+        "top": 0,
+        "right": 117,
+        "bottom": 11
+      },
+      "license": {
+        "type": "UNKNOWN",
+        "holder": "UNKNOWN",
+        "note": "User-provided for KidsCode CodePets; commercial scope to be confirmed"
+      },
+      "notes": "Original preserved. QA composites/thumbnails are derivatives, not production assets. Visual baseline accepted; engineering checks still fail on alpha/safe margin.",
+      "visualStatus": "VISUALLY_ACCEPTED_AS_BASELINE",
+      "visualAcceptedAt": "2026-12-06",
+      "visualAcceptanceNote": "User confirmed 3C-A visual baseline; not engineering acceptance, not APPROVED/PRODUCTION."
+    },
+    {
+      "assetId": "CP001-3C-GROUP-SOURCE",
+      "assetType": "concept-group-sheet",
+      "speciesId": "CP-001",
+      "stageId": "S03",
+      "direction": "group-of-3",
+      "fileName": "CP001-3C-GROUP-SOURCE.png",
+      "path": "assets/CP001/3C/original/CP001-3C-GROUP-SOURCE.png",
+      "status": "REFERENCE_ONLY",
+      "approved": false,
+      "production": false,
+      "source": {
+        "provider": "ChatGPT (external conversation)",
+        "model": "UNKNOWN",
+        "prompt": "UNKNOWN",
+        "seed": "UNKNOWN",
+        "generatedAt": "UNKNOWN",
+        "receivedAt": "2026-12-06"
+      },
+      "technical": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGBA",
+        "alpha": {
+          "transparent": 707563,
+          "opaque": 351,
+          "soft": 864614,
+          "a1_10": 260397,
+          "a11_64": 30402,
+          "a65_128": 4985,
+          "a129_200": 5637,
+          "a201_254": 563193,
+          "softPct": 54.98
+        },
+        "bboxAlphaGt10": [
+          115,
+          0,
+          2055,
+          713
+        ],
+        "bboxAlphaGt128": [
+          116,
+          0,
+          2053,
+          712
+        ],
+        "bboxAlphaGt250": [
+          117,
+          8,
+          2052,
+          711
+        ],
+        "fileSize": 1536271,
+        "sha256": "7cd1eb8bc645e1b7c94a044baf47c856c48ab82151efe69a37e1a76311446288"
+      },
+      "notes": "Three-concept comparison sheet; rightmost is 3C. Original preserved."
+    }
+  ],
+  "qa": [
+    "assets/CP001/3C/qa/3C-white.png",
+    "assets/CP001/3C/qa/3C-dark.png",
+    "assets/CP001/3C/qa/3C-checker.png",
+    "assets/CP001/3C/qa/3C-thumb-64.png",
+    "assets/CP001/3C/qa/3C-thumb-128.png",
+    "assets/CP001/3C/qa/3C-thumb-256.png"
+  ],
+  "repository": {
+    "name": "kidscode-codepets-art",
+    "visibility": "private",
+    "localPath": "/Users/yijia/kidscode-codepets-art",
+    "note": "Art-only repository; no secrets."
+  }
+}

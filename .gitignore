@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+.secrets/
+node_modules/
+*.psd
+*.psb
+*.blend
+*.blend1
+*.spine
+*.skel
+*.atlas
+*.zip
