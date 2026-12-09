@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodePets Premium 3D Lab · CP001 3C</title>
+    <link rel="icon" href="data:," />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="./static/premium-DSJdnuIX.js"></script>
+    <link rel="modulepreload" crossorigin href="./static/OrbitControls-Bf71R8s4.js">
+    <link rel="stylesheet" crossorigin href="./static/premium-C1Mk7tbq.css">
+  </head>
+  <body>
+    <div id="premium-app">
+      <header class="top">
+        <div>
+          <p class="eyebrow">CODEPETS · PREMIUM 3D LAB</p>
+          <h1>CP001 3C · 精品 3D 候选评审</h1>
+        </div>
+        <div class="chips">
+          <span class="chip chip--bad">AI 3D：0 候选</span>
+          <span class="chip chip--bad">BLOCKED：无工具/凭据</span>
+          <span class="chip chip--warn">3C 原创保留</span>
+          <a href="./index.html">模型库 ↗</a>
+        </div>
+      </header>
+
+      <aside class="left">
+        <section class="card">
+          <h2>3C 参考原画</h2>
+          <div class="reference">
+            <img src="https://cdn.jsdelivr.net/gh/ydjb7g9yyc-create/kidscode-codepets-art@main/assets/CP001/3C/original/CP001-S03-3C-CANDIDATE.png" alt="CP001 3C 参考原画" />
+          </div>
+          <p class="muted">只用现有 3C 原画做同源对比；不重新设计角色。</p>
+        </section>
+
+        <section class="card">
+          <h2>工具状态</h2>
+          <div id="tools" class="tool-list"></div>
+        </section>
+
+        <section class="card">
+          <h2>候选模型</h2>
+          <div class="import-row">
+            <input id="file-input" type="file" accept=".glb" hidden />
+            <button id="btn-import" class="primary">导入 GLB 候选</button>
+            <button id="btn-control">技术对照</button>
+          </div>
+          <div id="candidate-list" class="candidate-list"></div>
+          <p class="muted">当前 0 个 AI 候选。导入真实 GLB 后才会显示模型；不会用静态图冒充。</p>
+        </section>
+
+        <section class="card">
+          <h2>评审记录</h2>
+          <div class="import-row">
+            <input id="reviewer" class="text-input" placeholder="评审人" />
+            <select id="verdict">
+              <option value="REVIEW">待评审</option>
+              <option value="VISUAL_PASS">视觉通过</option>
+              <option value="REJECTED">否决</option>
+            </select>
+            <button id="btn-record">记录</button>
+          </div>
+          <textarea id="note" class="text-area" placeholder="备注：比例/面罩/材质/网格问题…"></textarea>
+          <div id="records" class="records"></div>
+          <button id="btn-export">导出评审 JSON</button>
+        </section>
+      </aside>
+
+      <main class="stage-wrap">
+        <div id="stage" class="stage"></div>
+        <div class="hud">
+          <div>
+            <p class="eyebrow" id="hud-source">NO CANDIDATE</p>
+            <h2 id="hud-name">导入一个真实 GLB 候选</h2>
+          </div>
+          <div class="hud-actions">
+            <button data-view="front">正</button>
+            <button data-view="side">侧</button>
+            <button data-view="back">背</button>
+            <button id="btn-reset">⌖</button>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="btn-rotate">自动旋转：关</button>
+          <button id="btn-white">白模</button>
+          <button id="btn-wire">线框</button>
+          <button id="btn-material">材质</button>
+          <select id="lighting">
+            <option value="studio">棚拍光</option>
+            <option value="dark">深色环境</option>
+            <option value="warm">暖光</option>
+          </select>
+          <button id="btn-compare">并排对比</button>
+        </div>
+        <div id="empty" class="empty">
+          <div>
+            <p class="eyebrow">NO MODEL</p>
+            <h2>0 个真实候选</h2>
+            <p>本机无 Meshy / Tripo / 混元 3D / Rodin 凭据，Blender 未安装；本轮未生成 3C 候选。导入 GLB 后可实时旋转、切换正/侧/背、白模/线框/材质和动画。</p>
+          </div>
+        </div>
+      </main>
+
+      <aside class="right">
+        <section class="card">
+          <h2>模型数据</h2>
+          <dl id="stats">
+            <dt>状态</dt><dd>NO_CANDIDATE</dd>
+          </dl>
+        </section>
+        <section class="card">
+          <h2>动画</h2>
+          <div id="animations" class="chips"><span class="chip">无</span></div>
+        </section>
+        <section class="card">
+          <h2>来源 / 授权 / 成本</h2>
+          <textarea id="source-note" class="text-area" placeholder="工具、模型版本、许可、费用、prompt/seed、上传数据条款…"></textarea>
+          <button id="btn-save-note">保存到当前候选</button>
+        </section>
+        <section class="card">
+          <h2>品质否决门禁</h2>
+          <ul class="notes">
+            <li>低多边形素材感</li>
+            <li>通用机器人造型</li>
+            <li>与 3C 原画明显不一致</li>
+            <li>粗糙曲面 / 廉价材质</li>
+            <li>纹理拉伸 / 背面结构错误</li>
+            <li>无法制作核心动作</li>
+            <li>商业授权不明确</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>
