@@ -120,3 +120,9 @@ Do not share a personal access token in chat. The GitHub connector should use it
 Interactive Three.js lab with CC0 assets:
 
 https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/
+
+## 3D Asset Lab
+
+Interactive Three.js lab with **249 CC0 models / 70 character candidates** (24 curated pets):
+
+https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/
