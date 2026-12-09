@@ -1,3 +1,5 @@
+> VISUAL VERDICT: the open-source low-poly models are **REJECTED_FOR_CORE_ART**. They are kept for technical prototypes only. 3C and the original CodePets art remain the visual baseline.
+
 # KidsCode CodePets Art Assets
 
 Public art-asset repository for KidsCode CodePets. This repository is intentionally separate from the product codebase so large images, review boards, and art manifests do not pollute the application repository.
