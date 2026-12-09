@@ -1,0 +1,36 @@
+{
+  "title": "CP001 3C Premium 3D 候选评审",
+  "date": "2026-12-09",
+  "status": "NO_CANDIDATE",
+  "candidateCount": 0,
+  "interactiveUrl": "https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/premium.html",
+  "staticImageUrl": "https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/review/premium-empty.png",
+  "reference": "CP001 3C original concept (NOT APPROVED / NOT PRODUCTION)",
+  "tools": {
+    "Meshy": "BLOCKED_NO_ACCOUNT_API",
+    "Tripo": "BLOCKED_NO_ACCOUNT_API",
+    "Hunyuan3D": "BLOCKED_NO_TENCENT_CLOUD_KEY",
+    "Rodin": "BLOCKED_NO_BUSINESS_API",
+    "Blender": "NOT_INSTALLED"
+  },
+  "verified": [
+    "Premium Lab imports real GLB",
+    "orbit/zoom/front/side/back",
+    "white/wireframe/material",
+    "studio/dark/warm lighting",
+    "stats/animation/records",
+    "negative control RobotExpressive loaded and correctly labeled"
+  ],
+  "notVerified": [
+    "actual CP001 3C AI-generated GLB",
+    "Blender cleanup/retopo/rig",
+    "commercial license of generated output",
+    "real-device performance"
+  ],
+  "nextDecisions": [
+    "authorize minimal Tripo/Meshy trial budget",
+    "authorize uploading 3C to selected private tool",
+    "provide 3C multi-view or accept single-image risk",
+    "install Blender for cleanup"
+  ]
+}
