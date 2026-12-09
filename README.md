@@ -128,3 +128,11 @@ https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/
 Interactive Three.js lab with **249 CC0 models / 70 character candidates** (24 curated pets):
 
 https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/
+
+## Premium 3D Lab
+
+- Interactive: https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/premium.html
+- 3C AI candidates: **0**
+- Static review image: https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/review/premium-empty.png
+- Review index: https://ydjb7g9yyc-create.github.io/kidscode-codepets-art/lab/review/index.md
+- Meshy/Tripo/Hunyuan3D/Rodin: BLOCKED (no credentials); Blender: NOT_INSTALLED
