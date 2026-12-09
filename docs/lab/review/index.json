@@ -32,5 +32,15 @@
     "authorize uploading 3C to selected private tool",
     "provide 3C multi-view or accept single-image risk",
     "install Blender for cleanup"
-  ]
+  ],
+  "chinaPlan": {
+    "recommended": "Tripo 中国站（tripo3d.com）",
+    "minimumBudget": "¥70 / 1,000 credits",
+    "zeroCost": "腾讯混元 3D 网页每日免费额度",
+    "alternatives": [
+      "Meshy 中国站 meshy.cn（支付宝/微信）",
+      "Rodin 经火山方舟（人民币/发票）"
+    ],
+    "note": "price/terms as of 2026-12; verify official pages"
+  }
 }
